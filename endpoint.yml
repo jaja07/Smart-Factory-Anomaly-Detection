@@ -1,0 +1,4 @@
+# endpoint.yml
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineEndpoint.schema.json
+name: vibration-endpoint-hj
+auth_mode: key

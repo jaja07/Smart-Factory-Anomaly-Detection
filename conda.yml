@@ -1,0 +1,12 @@
+# conda.yml
+name: project_environment
+channels: 
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip:
+    - azureml-inference-server-http
+    - scikit-learn==1.4.2
+    - joblib==1.4.2
+    - numpy==1.26.4
